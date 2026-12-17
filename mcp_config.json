@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "outlook-multi-account": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/src/mcp-server.mjs"
+      ],
+      "env": {
+        "OUTLOOK_CLIENT_ID": "${OUTLOOK_CLIENT_ID}",
+        "OUTLOOK_TENANT_ID": "${OUTLOOK_TENANT_ID}",
+        "OUTLOOK_CONFIG_DIR": "${OUTLOOK_CONFIG_DIR}",
+        "OUTLOOK_SCOPES": "${OUTLOOK_SCOPES}"
+      }
+    }
+  }
+}

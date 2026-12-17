@@ -1,0 +1,38 @@
+{
+  "name": "outlook-multi-account-plugin",
+  "version": "1.0.0",
+  "description": "Zero-dependency multi-account Outlook & Microsoft 365 Antigravity plugin (stdio MCP server + CLI) powered by Microsoft Graph v1.0.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "outlook-multi": "./bin/outlook-multi.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/mcp-server.mjs",
+    "cli": "node ./bin/outlook-multi.mjs",
+    "test": "node --test test/*.test.mjs",
+    "test:verbose": "node --test --test-reporter=spec test/*.test.mjs"
+  },
+  "keywords": [
+    "outlook",
+    "microsoft-365",
+    "microsoft-graph",
+    "mcp",
+    "antigravity-plugin",
+    "multi-account",
+    "oauth2",
+    "pkce",
+    "device-code"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/albsmith23-eng/outlook-multi-account-plugin.git"
+  },
+  "license": "MIT",
+  "dependencies": {}
+}

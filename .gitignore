@@ -1,0 +1,17 @@
+# Local credentials & runtime artifacts
+.env
+.env.*
+*.log
+accounts.json
+tokens.json
+.outlook-multi-account/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies (project is strictly zero-dependency)
+node_modules/
+coverage/

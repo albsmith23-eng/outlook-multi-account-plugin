@@ -1,0 +1,37 @@
+{
+  "name": "outlook-multi-account",
+  "displayName": "Outlook & Microsoft 365 (Multi-Account)",
+  "version": "1.0.0",
+  "description": "Zero-dependency multi-account Outlook & Microsoft 365 plugin for Antigravity. Connects unlimited personal (Outlook.com/Hotmail/Live) and work/school (Microsoft 365 Entra ID) accounts via Microsoft Graph v1.0 using OAuth 2.0 Device Code and PKCE (prompt=select_account), with cross-account \"all\" mail, search, calendar, and contacts queries.",
+  "author": {
+    "name": "albsmith23-eng",
+    "url": "https://github.com/albsmith23-eng"
+  },
+  "homepage": "https://github.com/albsmith23-eng/outlook-multi-account-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/albsmith23-eng/outlook-multi-account-plugin"
+  },
+  "license": "MIT",
+  "keywords": [
+    "outlook",
+    "microsoft-365",
+    "m365",
+    "microsoft-graph",
+    "multi-account",
+    "email",
+    "calendar",
+    "contacts",
+    "mcp",
+    "oauth2",
+    "pkce",
+    "device-code",
+    "zero-dependency"
+  ],
+  "suggestedPrompts": [
+    "Show my unread emails across all Outlook accounts",
+    "What meetings do I have today across all my Microsoft 365 calendars?",
+    "Search all connected Outlook accounts for invoices from this month",
+    "Connect a new Outlook account named consulting using Device Code login"
+  ]
+}
